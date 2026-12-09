@@ -32,7 +32,12 @@ export async function gdataInitUI(window, document, version) {
 
   // Load the listbox with calendars to migrate
   let listbox = document.getElementById("calendars-listbox");
-  for (let calendar of window.sortCalendarArray(getMigratableCalendars())) {
+  let calendars = getMigratableCalendars();
+  // Thunderbird 160 removed sortCalendarArray, the calendars are already sorted there
+  if (window.sortCalendarArray) {
+    calendars = window.sortCalendarArray(calendars);
+  }
+  for (let calendar of calendars) {
     let item = document.createXULElement("checkbox");
     item.setAttribute("label", calendar.name);
     item.setAttribute("value", calendar.id);
