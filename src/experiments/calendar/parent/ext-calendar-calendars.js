@@ -216,9 +216,13 @@ this.calendar_calendars = class extends ExtensionAPI {
                   }
                 },
               };
-              offlineStorage
+              // Thunderbird 158 and later return a promise and no longer call the listener
+              const deleted = offlineStorage
                 .QueryInterface(Ci.calICalendarProvider)
                 .deleteCalendar(offlineStorage, listener);
+              if (deleted) {
+                deleted.then(resolve, reject);
+              }
             });
 
             calendar.wrappedJSObject.mObservers.notify("onLoad", [calendar]);

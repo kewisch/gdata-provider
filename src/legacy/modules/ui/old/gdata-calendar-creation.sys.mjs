@@ -37,6 +37,8 @@ export function gdataInitUI(window, document, version) {
       #gdata-calendar-list richlistitem[error]::before {
         content: " ";
         background: url("chrome://global/skin/icons/error.svg");
+        -moz-context-properties: fill;
+        fill: currentColor;
         position: absolute;
         top: 0;
         left: 0;
