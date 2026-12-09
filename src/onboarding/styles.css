@@ -126,6 +126,10 @@ h2 {
   padding-bottom: 4px;
   position: relative;
 }
+.section p.warning a {
+  /* The box stays yellow in the dark theme, the theme's light link color is unreadable there */
+  color: #0b4ea2;
+}
 .section p.warning::before {
   content: "⚠️";
   font-size: 30px;
