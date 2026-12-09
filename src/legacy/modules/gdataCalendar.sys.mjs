@@ -758,9 +758,13 @@ export class calGoogleCalendar extends cal.provider.BaseClass {
           }
         },
       };
-      this.mOfflineStorage
+      // Thunderbird 158 and later return a promise and no longer call the listener
+      let deleted = this.mOfflineStorage
         .QueryInterface(Ci.calICalendarProvider)
         .deleteCalendar(this.mOfflineStorage, listener);
+      if (deleted) {
+        deleted.then(resolve, reject);
+      }
     });
   }
 
