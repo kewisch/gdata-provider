@@ -121,6 +121,22 @@ export class calGoogleCalendar extends cal.provider.BaseClass {
     }
   }
 
+  /**
+   * True for a secondary calendar whose email identity was set explicitly
+   * in the calendar properties (a non-empty imip.identity.key).
+   */
+  get isSecondaryEventCalendar() {
+    return !!this.mCalendarName && !this.isDefaultCalendar;
+  }
+
+  get hasUserImipIdentity() {
+    if (!this.isSecondaryEventCalendar) {
+      return false;
+    }
+    const key = this.getProperty("imip.identity.key");
+    return typeof key == "string" && key.length > 0;
+  }
+
   get isDefaultCalendar() {
     return this.mCalendarName ? !this.mCalendarName.endsWith("@group.calendar.google.com") : false;
   }
@@ -337,9 +353,27 @@ export class calGoogleCalendar extends cal.provider.BaseClass {
         break;
       }
       case "organizerId":
+        // A secondary calendar with an email identity chosen by the user
+        // takes its organizer address from that identity (base class).
+        if (this.hasUserImipIdentity) {
+          break;
+        }
         return "mailto:" + this.mCalendarName;
+      case "imip.identity":
+        // Secondary calendars only get an identity when the user picked
+        // one explicitly; never fall back to the default identity.
+        if (this.isSecondaryEventCalendar && !this.hasUserImipIdentity) {
+          return null;
+        }
+        break;
       case "itip.transport":
-        if (
+        if (this.isSecondaryEventCalendar) {
+          if (!this.hasUserImipIdentity) {
+            // Secondary calendars accept invitations only once the user
+            // has assigned an email identity in the calendar properties.
+            return null;
+          }
+        } else if (
           !this.isDefaultCalendar ||
           !lazy.messenger.gdataSyncPrefs.get("settings.enableEmailInvitations", false)
         ) {
@@ -351,9 +385,11 @@ export class calGoogleCalendar extends cal.provider.BaseClass {
         break;
       case "imip.identity.disabled":
         // Disabling this hides the picker for identities in the new
-        // calendar wizard and calendar properties dialog. This should
-        // be done for all secondary calendars as they cannot accept
-        // invitations and if email invitations are generally disabled.
+        // calendar wizard and calendar properties dialog. Secondary event
+        // calendars always show it, so an identity can be assigned.
+        if (this.isSecondaryEventCalendar) {
+          return false;
+        }
         if (
           !this.isDefaultCalendar ||
           !lazy.messenger.gdataSyncPrefs.get("settings.enableEmailInvitations", false)
