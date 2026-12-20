@@ -136,5 +136,251 @@
         "example": "The session id (what the user enters as an email in the new calendar dialog)"
       }
     }
+  },
+  "gdataProviderLabelLegacy": {
+    "message": "$name$ (äldre)",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "My Calendar (Legacy)"
+      }
+    }
+  },
+  "gdata.migration.notification": {
+    "message": "Vissa av dina kalendrar kan migreras till Provider for Google Calendar"
+  },
+  "gdata.migration.dont-upgrade.label": {
+    "message": "Uppgradera inte"
+  },
+  "gdata.migration.cancel.label": {
+    "message": "Avbryt"
+  },
+  "gdata.migration.cancel.accesskey": {
+    "message": "A"
+  },
+  "gdata.wizard.session.legacy": {
+    "message": "Provider for Google Calendar använder nu en nyare metod med bättre tillförlitlighet och fler funktioner. Gå tillbaka och välj det nya alternativet för att fortsätta. Om du har problem med metoden, meddela utvecklaren innan du fortsätter. Du kan tillfälligt använda den äldre metoden, men den tas bort efter övergången."
+  },
+  "gdata.wizard.session.reportIssue": {
+    "message": "Rapportera ett problem nu"
+  },
+  "gdata.wizard.calendars.birthdays": {
+    "message": "$calendar_name$ (Födelsedagar)",
+    "placeholders": {
+      "calendar_name": {
+        "content": "$1",
+        "example": "The original calendar name will be inserted here"
+      }
+    }
+  },
+  "gdata.wizard.action.authenticate": {
+    "message": "Autentisera"
+  },
+  "gdata.wizard.action.subscribe": {
+    "message": "Prenumerera"
+  },
+  "settings.legacySection": {
+    "message": "Äldre inställningar"
+  },
+  "settings.legacySectionDescription": {
+    "message": "Dessa inställningar gäller bara äldre kalendrar. E-postinbjudningar och deltagare är alltid aktiverade för nya kalendrar, eftersom synkroniseringen är betydligt tillförlitligare."
+  },
+  "settings.sendEventNotifications": {
+    "message": "Skicka e-postaviseringar till händelsens gäster"
+  },
+  "settings.forcePlainText": {
+    "message": "Tvinga användning av oformaterad text i händelsebeskrivningar"
+  },
+  "settings.enableEmailInvitations": {
+    "message": "Aktivera e-postschemaläggning"
+  },
+  "settings.enableAttendees": {
+    "message": "Synkronisera deltagare"
+  },
+  "settings.migrateCalendars": {
+    "message": "Migrera skrivskyddade kalendrar"
+  },
+  "settings.migrateCalendars.disabled": {
+    "message": "Det finns för närvarande inga skrivskyddade kalendrar att migrera"
+  },
+  "eventdialog.conferenceLabel": {
+    "message": "Konferens:"
+  },
+  "eventdialog.conferenceRemove": {
+    "message": "Ta bort konferens"
+  },
+  "eventdialog.conferenceNone": {
+    "message": "Ingen"
+  },
+  "eventdialog.conferenceUndo": {
+    "message": "Ångra"
+  },
+  "eventdialog.joinVia.video": {
+    "message": "Anslut via videokonferens"
+  },
+  "eventdialog.joinVia.phone": {
+    "message": "Telefon"
+  },
+  "eventdialog.joinVia.sip": {
+    "message": "SIP"
+  },
+  "eventdialog.joinVia.more": {
+    "message": "Mer konferensinformation"
+  },
+  "eventdialog.codeType.meetingCode": {
+    "message": "Möteskod"
+  },
+  "eventdialog.codeType.accessCode": {
+    "message": "Åtkomstkod"
+  },
+  "eventdialog.codeType.passcode": {
+    "message": "Lösenkod"
+  },
+  "eventdialog.codeType.password": {
+    "message": "Lösenord"
+  },
+  "eventdialog.codeType.pin": {
+    "message": "PIN-kod"
+  },
+  "eventdialog.oooEvent": {
+    "message": "Frånvarande"
+  },
+  "eventdialog.focusEvent": {
+    "message": "Fokustid"
+  },
+  "eventdialog.gmailEvent": {
+    "message": "Den här händelsen skapades automatiskt från Gmail. Alla uppgifter kan inte redigeras."
+  },
+  "eventdialog.birthdayAgeFuture": {
+    "message": "Fyller $age$ den $date$",
+    "placeholders": {
+      "age": {
+        "content": "$1",
+        "example": "The age of the person on the date"
+      },
+      "date": {
+        "content": "$2",
+        "example": "The date the person is turning that age"
+      }
+    }
+  },
+  "eventdialog.birthdayAgePast": {
+    "message": "Fyllde $age$ den $date$",
+    "placeholders": {
+      "age": {
+        "content": "$1",
+        "example": "The age of the person on the date"
+      },
+      "date": {
+        "content": "$2",
+        "example": "The date the person is turning that age"
+      }
+    }
+  },
+  "propertiesdialog.upgradeTitle": {
+    "message": "Uppgradera"
+  },
+  "propertiesdialog.upgradeDescription": {
+    "message": "Provider for Google Calendar använder nu en nyare metod med bättre tillförlitlighet och fler funktioner. Uppgradera din kalender eftersom detta blir det enda alternativet i framtiden. Om du får problem kan du avsluta prenumerationen och prenumerera igen med det äldre alternativet tills vidare. Uppgraderingen tar en stund om du har en stor kalender."
+  },
+  "propertiesdialog.upgradeDescription.duplicate": {
+    "message": "Provider for Google Calendar använder nu en ny metod med bättre tillförlitlighet och fler funktioner. Du prenumererar på kalendern två gånger, en gång med den äldre metoden och en gång med den nya. Detta är den äldre prenumerationen. Du kan avsluta den och behålla den nya."
+  },
+  "propertiesdialog.upgradeButton": {
+    "message": "Uppgradera nu"
+  },
+  "propertiesdialog.unsubscribeButton": {
+    "message": "Avsluta prenumeration"
+  },
+  "onboarding.welcome.p1": {
+    "message": "Provider for Google Calendar blev början på min resa inom öppen källkod. År 2006 fanns det inget enkelt sätt att ansluta Thunderbird till Google Calendar. Av nyfikenhet och en vilja att hjälpa till undersökte jag Googles API:er och hittade ett sätt att koppla ihop dem, så att otaliga Thunderbird-användare fick tillgång till Google Calendar. Upplevelsen gav mig både en känsla av mening och möjligheter till en yrkeskarriär där öppen källkod är en naturlig del av vardagen."
+  },
+  "onboarding.welcome.p2": {
+    "message": "Nu är du en del av den här resan med mig. Ditt stöd betyder mycket för mig, och jag kan inte föreställa mig en framtid utan det här tillägget."
+  },
+  "onboarding.getstarted.title": {
+    "message": "Kom igång"
+  },
+  "onboarding.getstarted.imgalt": {
+    "message": "Sidofältet i Thunderbirds kalendervy med knappen för en ny kalender längst ner"
+  },
+  "onboarding.getstarted.p1": {
+    "message": "Vet du inte var du ska börja? Prenumerera först på dina kalendrar. Gå till kalenderfliken i Thunderbird och klicka på ”Ny kalender” längst ner i sidofältet."
+  },
+  "onboarding.providertype.title": {
+    "message": "I nätverket?"
+  },
+  "onboarding.providertype.imgalt": {
+    "message": "Dialogrutan för en ny kalender med alternativet Google Calendar"
+  },
+  "onboarding.providertype.p1": {
+    "message": "Du ser tre alternativ: På min dator, I nätverket och Provider for Google Calendar. Även om Google Calendar tekniskt sett finns i nätverket ska du välja det leverantörsspecifika alternativet."
+  },
+  "onboarding.providertype.p2": {
+    "message": "Ange din e-postadress på nästa skärm. Använd din egen adress även om du prenumererar på någon annans kalender. Om du redan prenumererar på personens kalender på Google Calendar-webbplatsen visas den på ditt konto."
+  },
+  "onboarding.selectcalendars.title": {
+    "message": "Välj dina kalendrar"
+  },
+  "onboarding.selectcalendars.imgalt": {
+    "message": "En lista med kalendrar och kryssrutor bredvid"
+  },
+  "onboarding.selectcalendars.p1": {
+    "message": "Därefter ombeds du logga in. Inloggningsdialogen anger vilken e-postadress som ska användas, så kontrollera att du loggar in på rätt konto. Om du senare ombeds logga in igen ska du använda det angivna kontot."
+  },
+  "onboarding.selectcalendars.p2": {
+    "message": "Välj på nästa skärm de kalendrar och uppgiftslistor du vill prenumerera på. Tidigare prenumererade kalendrar visas som redan tillagda. Avsluta prenumerationer via snabbmenyn i Thunderbirds kalenderlista."
+  },
+  "onboarding.allset.title": {
+    "message": "Allt är klart!"
+  },
+  "onboarding.allset.imgalt": {
+    "message": "Den nya uppgiftsdialogen med bara de relevanta fälten"
+  },
+  "onboarding.allset.p1": {
+    "message": "Det var allt. Den första synkroniseringen kan ta en stund, särskilt om du har många händelser. Thunderbird kan verka ha hängt sig på grund av hur händelser hanteras. Låt det arbeta i upp till en halvtimme innan du antar att något är fel. Oftast blir synkroniseringen klar inom en minut."
+  },
+  "onboarding.allset.p2": {
+    "message": "Vad händer nu? Dags att boka några händelser. En fördel med Provider for Google Calendar jämfört med den inbyggda CalDAV-anslutningen är att händelsedialogen kan anpassas mer. Du kan ställa in standardlarm och integritetsinställningar. Du kan också hantera Google Tasks direkt i Thunderbird."
+  },
+  "onboarding.weblate.title": {
+    "message": "Vill du ha innehållet på ditt språk?"
+  },
+  "onboarding.weblate.imgalt": {
+    "message": "Skärmbild av Weblate där en sträng översätts från engelska till tyska"
+  },
+  "onboarding.weblate.p1": {
+    "message": "Provider for Google Calendar använder Weblate för översättningar, där du enkelt kan översätta strängar till ditt språk. Talar du ett annat språk än engelska och vill hjälpa till?"
+  },
+  "onboarding.weblate.p2": {
+    "message": "$link_start$Hjälp till med översättningen$link_end$ i dag! Kan du få ditt språk till 100 %?",
+    "placeholders": {
+      "link_start": {
+        "content": "$1"
+      },
+      "link_end": {
+        "content": "$2"
+      }
+    }
+  },
+  "onboarding.footer.p1": {
+    "message": "Om du har frågor, kontakta mig via tilläggets $link_start$GitHub-sida$link_end$. Där kan du också bidra till att förbättra framtida versioner av tillägget.",
+    "placeholders": {
+      "link_start": {
+        "content": "$1"
+      },
+      "link_end": {
+        "content": "$2"
+      }
+    }
+  },
+  "onboarding.footer.p2": {
+    "message": "Tack för att du läste ända till slutet! Jag hoppas att du är lika entusiastisk över tillägget som jag. Prova det gärna först, men om du redan är övertygad uppskattar jag ditt stöd."
+  },
+  "onboarding.footer.donate.text": {
+    "message": "Skicka ett tackbidrag"
+  },
+  "onboarding.donate.amount": {
+    "message": "16usd"
   }
 }
